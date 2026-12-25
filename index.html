@@ -1220,8 +1220,7 @@
                     height: 240
                 });
                 await cameraUtils.start();
-            } catch (error) {
-                console.error('Không thể khởi động webcam:', error);
+            } catch (error) { 
                 showError('Không thể mở webcam. Hãy cho phép truy cập camera hoặc mở trang qua HTTPS/localhost.');
                 setStatus('🎄 Chế độ không cần webcam', '#FFD700');
                 systemStarted = false;
